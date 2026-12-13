@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FORMA — Bucătării și mobilier la comandă în Chișinău</title>
+<meta name="description" content="Descoperă colecțiile de bucătării FORMA și amenajează-ți spațiul în configuratorul 3D. Alege fronturile, blatul, insula și poziția mobilierului.">
+<meta name="theme-color" content="#f8f7f2"><link rel="icon" href="forma.svg">
+<link rel="preload" href="assets/noce.jpg" as="image"><link rel="preload" href="assets/cormorant.ttf" as="font" crossorigin>
+<link rel="stylesheet" href="site.css"><script src="products.js" defer></script><script defer src="site.js"></script>
+<link rel="stylesheet" href="requests.css"><script defer src="requests.js"></script></head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg"><symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 10 9-5m-9 5L3 7m9 5v10M7.5 4.5l9 5"/></symbol><symbol id="mark" viewBox="0 0 24 24"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"/></symbol><symbol id="prev" viewBox="0 0 24 24"><path d="m14.8 5-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="m9.2 5 7 7-7 7"/></symbol><symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol></svg>
+<header><div class="wrap bar">
+<a class="brand" href="#acasa"><img src="forma.svg" alt="">FORMA</a>
+<nav id="links"><a href="#colectii">Colecții</a><a href="#catalog">Catalog</a><a href="#materiale">Materiale</a><a href="#servicii">Servicii</a><a href="#intrebari">Întrebări</a></nav>
+<div class="tools"><button data-open="saved" title="Proiectele mele" aria-label="Proiectele mele"><svg><use href="#mark"/></svg></button>
+<button class="btn dark" data-offer>Cere ofertă</button>
+<button id="hamb" aria-controls="links" aria-label="Meniu" aria-expanded="false"><i></i><i></i></button></div>
+</div></header>
+<main>
+<section id="acasa" class="hero" aria-label="Bucătării FORMA">
+<div class="copy">
+<h1>Bucătării<br>la comandă</h1>
+<p>Alege finisajele, mută insula și vezi în 3D cum se potrivește mobila în bucătăria ta.</p>
+<div class="actions"><button class="btn dark" data-open="hero"><svg><use href="#cube"/></svg>Configurează în 3D</button><a class="textlink" href="#colectii">Vezi colecțiile</a></div>
+</div>
+<div class="scene">
+<div class="photos"><img class="on" fetchpriority="high" src="assets/noce.jpg" alt="Bucătărie cu fronturi din nuc, dulapuri crem și insulă"><img src="assets/bianca.jpg" alt="Bucătărie luminoasă cu insulă albă"><img src="assets/ombra.jpg" alt="Bucătărie cu fronturi negre și lumină de la fereastră"></div>
+<button class="pin p1" data-open="part"><i></i><span></span><svg><use href="#next"/></svg></button>
+<button class="pin p2" data-open="part"><i></i><span></span><svg><use href="#next"/></svg></button>
+<div class="controls"><button aria-label="Colecția precedentă" data-dir="-1"><svg><use href="#prev"/></svg></button><span class="position"><b>01</b> / 03</span><button aria-label="Colecția următoare" data-dir="1"><svg><use href="#next"/></svg></button></div>
+</div>
+<button class="signature" data-open="hero"><span class="samples"></span><span aria-live="polite"><strong></strong><small></small></span><svg><use href="#arr"/></svg></button>
+</section>
+<section id="colectii" class="wrap block">
+<div class="title"><h2>Colecții</h2><p>Compară cele trei modele, apoi schimbă dimensiunile și materialele în configurator.</p></div>
+<div class="gallery">
+<button class="preview" data-open="hero"><img loading="lazy" src="assets/noce.jpg" alt="Noce"></button>
+<div class="picker">
+<div class="models" aria-label="Alege colecția" role="group"></div>
+<button class="btn dark" data-open="hero"><span>Deschide Noce în 3D</span><svg><use href="#arr"/></svg></button>
+</div></div>
+</section>
+<section class="wrap block" id="catalog">
+<div class="title"><h2>Bucătării modulare</h2><p>Modele Yasen listate la SmadShop. Schițele și simulările 3D sunt orientative. Verifică prețul și stocul la magazin.</p></div>
+<div class="catalogue"></div>
+</section><section id="materiale"><div class="wrap block pair"><div class="swatch-photo"><img src="assets/detail.jpg" loading="lazy" alt="Front mat cu mâner din alamă"></div>
+<div><h2>Materiale și finisaje</h2>
+<div class="options">
+<details open><summary>Fronturi mate<svg><use href="#plus"/></svg></summary><p>Cașmirul încălzește o bucătărie albă. Verdele închis pune în valoare mânerele din alamă și lemnul deschis al insulei.</p></details>
+<details><summary>Lemn și furnir<svg><use href="#plus"/></svg></summary><p>Alege stejarul pentru o fibră pronunțată sau nucul pentru nuanțe mai adânci. La fronturile alăturate, desenul lemnului poate continua de pe o ușă pe alta.</p></details>
+<details><summary>Organizare interioară<svg><use href="#plus"/></svg></summary><p>În sertarul de sub plită, separatoarele țin ustensilele la îndemână. Lângă mașina de spălat vase, sertarele adânci scurtează drumul până la locul farfuriilor.</p></details>
+</div><button class="btn dark" data-open="materials">Încearcă finisajele în 3D</button></div>
+</div></section>
+<section id="servicii" class="wrap block">
+<div class="title"><h2>Servicii</h2><p>Alege ce ai nevoie acum. Poți cere o ofertă și dacă nu ai încă dimensiunile exacte.</p></div>
+<div class="service-list">
+<button data-offer="Măsurători"><strong>Măsurători</strong><span>Indică localitatea și spune-ne ce dimensiuni cunoști deja.</span><u>Cere măsurători</u></button>
+<button data-offer="Proiectare 3D"><strong>Proiectare 3D</strong><span>Alege configurația care îți place sau descrie cum vrei să arate bucătăria.</span><u>Cere un proiect</u></button>
+<button data-offer="Consultanță pentru finisaje"><strong>Finisaje</strong><span>Spune-ne ce culori ai în cameră și ce materiale ai vrea să combini.</span><u>Cere consultanță</u></button>
+</div></section>
+<section class="wrap block pair story" id="atelier"><div><h2>Atelierul FORMA</h2>
+<p>Înainte să alegem culoarea, vedem cum folosești bucătăria. Unde lași cumpărăturile? Câți oameni gătesc deodată? O insulă cu locuri de șezut poate înlocui masa sau poate încurca trecerea.</p>
+<p>În planul 2D vezi spațiul liber din jurul insulei. În 3D poți privi bucătăria din mai multe unghiuri, încerca alte materiale și salva variantele preferate.</p>
+<button data-open="current" class="textlink">Deschide configuratorul</button></div>
+<div class="work"><img src="assets/studio.jpg" loading="lazy" alt="Tâmplar la bancul de lucru"><img src="assets/work.jpg" loading="lazy" alt="Trasarea unei măsurători pe lemn"></div></section>
+<section class="wrap block pair faq" id="intrebari"><div><h2>Întrebări frecvente</h2></div>
+<div><details><summary>Pot muta insula în cameră?<svg><use href="#plus"/></svg></summary><p>Da. Trage de simbolul de pe blat în 3D sau mută insula în planul 2D. Pentru reglaje în centimetri, deschide „Dimensiuni”. Cu simbolul de mutare selectat, săgețile deplasează insula cu 1 cm, iar Shift și săgețile cu 10 cm.</p></details>
+<details><summary>Pot proiecta o bucătărie fără insulă?<svg><use href="#plus"/></svg></summary><p>În „Insulă”, dezactivează opțiunea „Adaugă insulă”. Scaunele și lămpile de deasupra ei vor dispărea odată cu aceasta.</p></details>
+<details><summary>Unde găsesc proiectele salvate?<svg><use href="#plus"/></svg></summary><p>Apasă pe simbolul de semn de carte din partea de sus. Proiectele se păstrează în browserul în care le-ai creat. Poți și descărca o imagine pentru a o trimite altcuiva.</p></details>
+<details><summary>Pot comanda pe baza planului 3D?<svg><use href="#plus"/></svg></summary><p>Acesta este un showroom demonstrativ. Fotografiile oferă inspirație, iar modelele 3D sunt interpretări ajustabile. Pentru execuție este necesar un proiect tehnic pe baza măsurătorilor din încăpere.</p></details></div></section>
+<section class="contact" id="contact"><div class="wrap"><div><h2>De la idee la ofertă</h2><p>Include în cerere modelul ales sau descrie bucătăria pe care o ai în minte.</p><p class="demo-phone">+373 69 123 4•• <small>Număr demonstrativ</small></p></div><button class="btn" data-offer>Cere o ofertă</button></div></section></main>
+<footer><div class="wrap"><a class="brand" href="#acasa"><img src="forma.svg" alt="">FORMA</a><p>Studio de mobilier · Chișinău · Proiect demonstrativ</p><a href="credits.txt" target="_blank">Credite foto</a></div></footer>
+<dialog id="designer" aria-label="Configurator 3D"><div class="opening"><p role="status">Se deschide configuratorul…</p><div class="slow" hidden><p>Încărcarea durează mai mult decât de obicei.</p><button class="btn dark retry">Încearcă din nou</button></div><button class="textlink cancel">Înapoi la site</button></div><iframe title="Studio FORMA" allowfullscreen></iframe></dialog>
+</body></html>

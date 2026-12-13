@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FORMA — Configurator de bucătării 3D</title>
+<meta name="theme-color" content="#faf9f6"><link rel="icon" href="forma.svg">
+<link rel="stylesheet" href="style.css">
+<script src="products.js" defer></script><script defer src="lighting.js"></script>
+<script defer src="assets/three160.js"></script><script defer src="assets/extra.js"></script><script defer src="room.js"></script><script defer src="app.js"></script><link rel="stylesheet" href="requests.css"><script defer src="requests.js"></script></head>
+<body>
+<header>
+<button id="return" data-i="back">Înapoi la site</button>
+<nav><button id="home" class="current">Configurator 3D</button><button id="library">Proiectele mele</button></nav>
+<div class="headBtns"><button id="download" data-i="download" title="Descarcă imaginea" aria-label="Descarcă imaginea"></button><button id="save" aria-label="Salvează proiectul" title="Salvează proiectul" data-i="save">Salvează<span> proiectul</span></button><button id="quote" class="solid">Cere ofertă</button><button id="mobile" data-i="menu" aria-label="Meniu" aria-expanded="false"></button></div>
+</header>
+<main>
+<section class="stage" aria-label="Previzualizare bucătărie">
+<div class="bench"><div class="float topLeft"><button id="rename" title="Redenumește proiectul"><span id="name">Bucătăria mea</span><i data-i="edit"></i></button></div><div class="float atmos"><button id="evening" aria-label="Iluminare de seară" title="Iluminare de seară" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg><span>Seară</span></button><button id="doors" aria-label="Dulap deschis" title="Deschide sau închide dulapul" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3zM12 4v16m-3-9v2m6-2v2"/></svg><span>Deschide dulapul</span></button></div><div class="float topRight"><button id="undo" data-i="undo" aria-label="Anulează modificarea" title="Anulează"></button><button id="redo" data-i="redo" aria-label="Refă modificarea" title="Refă"></button></div></div>
+<div class="viewport"><div id="room"></div>
+<canvas id="plan" hidden></canvas>
+<div class="load" role="status">Se pregătește bucătăria…</div>
+
+
+<button id="move" data-i="move" aria-label="Mută insula" title="Trage pentru a muta insula"></button>
+</div>
+<div class="float toolbar"><button id="view3" class="active" data-i="box">3D</button><button id="view2" data-i="plan">Plan 2D</button><b></b><button id="out" data-i="minus" title="Micșorează" aria-label="Micșorează"></button><button id="in" data-i="plus" aria-label="Mărește" title="Mărește"></button><button id="center" data-i="reset" title="Vedere inițială" aria-label="Vedere inițială"></button><b></b><button id="full" data-i="full" title="Ecran complet" aria-label="Ecran complet"></button></div>
+<div id="hint"></div>
+
+</section>
+<aside>
+<div class="selectModel"><select aria-label="Alege modelul" id="model"></select><button id="looks">Galerie</button></div><div id="shopInfo" hidden></div><div class="tabs"><button class="active">Insulă</button><button>Culori</button><button>Dimensiuni</button></div>
+<div class="panels">
+<div class="panel">
+<div class="row heading"><h1>Adaugă insulă</h1><button role="switch" data-key="island" aria-label="Insulă de bucătărie"></button></div>
+<div id="types" aria-busy="true"></div>
+<div class="row line"><h3>Scaune de bar</h3><div class="counter"><button data-i="minus" aria-label="Scoate un scaun" id="less"></button><strong id="count"></strong><button data-i="plus" id="more" aria-label="Adaugă un scaun"></button></div></div>
+<details class="extra"><summary>Alte opțiuni</summary><div class="row line"><h3>Dulapuri suspendate</h3><button role="switch" data-key="upper" aria-label="Dulapuri suspendate"></button></div>
+<div class="row line"><h3>Lămpi suspendate</h3><button role="switch" data-key="lamps" aria-label="Lămpi suspendate"></button></div>
+<div class="row line"><h3>Decorațiuni</h3><button role="switch" data-key="decor" aria-label="Decorațiuni"></button></div></details>
+</div>
+<div class="panel" hidden><h2>Materiale și culori</h2><div id="palette"></div></div>
+<div class="panel" hidden><h2>Dimensiuni și poziție</h2><div id="dims"></div><p class="note">Dimensiuni în centimetri. Distanțele se măsoară de la marginea blatului. Planul este orientativ.</p></div>
+<button id="clear" data-i="reset">Resetează configurația</button>
+</div>
+</aside>
+</main>
+<dialog><div class="row"><h2 id="title"></h2><button id="close" data-i="x" aria-label="Închide"></button></div><div id="content"></div></dialog>
+<div role="status" id="toast"></div>
+</body></html>
